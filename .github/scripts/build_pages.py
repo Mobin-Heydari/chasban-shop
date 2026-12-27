@@ -312,11 +312,25 @@ def main() -> int:
         shutil.rmtree(SITE)
     SITE.mkdir(parents=True)
 
-    shutil.copytree(
-        ROOT / "templates",
-        SITE / "templates",
-        ignore=shutil.ignore_patterns(".git", "__pycache__", "*.pyc", ".DS_Store", "Thumbs.db"),
+    # Publish only runtime assets. Keep source documentation and template
+    # index files out of the public website.
+    ignore = shutil.ignore_patterns(
+        ".git", "__pycache__", "*.pyc", ".DS_Store", "Thumbs.db",
+        "README.md", "AGENT_BRIEF.md", ".gitignore",
     )
+    for version in ("v1", "v2"):
+        source_version = ROOT / "templates" / version
+        target_version = SITE / "templates" / version
+        target_version.mkdir(parents=True, exist_ok=True)
+
+        for folder_name in ("assets", "css", "js"):
+            source_folder = source_version / folder_name
+            if source_folder.exists():
+                shutil.copytree(
+                    source_folder,
+                    target_version / folder_name,
+                    ignore=ignore,
+                )
 
     v1_html = prepare_v1((ROOT / "v1.html").read_text(encoding="utf-8"))
     v2_html = prepare_v2((ROOT / "v2.html").read_text(encoding="utf-8"))
