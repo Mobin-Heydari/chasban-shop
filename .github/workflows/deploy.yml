@@ -1,0 +1,111 @@
+name: CHASBAN | Build and Deploy V1 + V2
+run-name: CHASBAN Pages deployment
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "v1.html"
+      - "v2.html"
+      - "templates/**"
+      - ".github/scripts/**"
+      - ".github/workflows/deploy.yml"
+
+  pull_request:
+    branches:
+      - master
+    paths:
+      - "v1.html"
+      - "v2.html"
+      - "templates/**"
+      - ".github/scripts/**"
+      - ".github/workflows/deploy.yml"
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chasban-github-pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and validate both website versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Validate JavaScript syntax
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+
+          mapfile -d '' js_files < <(find templates -type f -name '*.js' -print0)
+
+          if ((${#js_files[@]} == 0)); then
+            echo "::error::No JavaScript files were found under templates/."
+            exit 1
+          fi
+
+          for file in "${js_files[@]}"; do
+            echo "Checking: $file"
+            node --check "$file"
+          done
+
+          echo "All JavaScript files passed syntax validation."
+
+      - name: Build pages and verify every local asset
+        shell: bash
+        env:
+          PYTHONUTF8: "1"
+          PYTHONUNBUFFERED: "1"
+        run: |
+          set -Eeuo pipefail
+          python3 .github/scripts/build_pages.py
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+          retention-days: 3
+
+  deploy:
+    name: Publish CHASBAN website
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy verified artifact to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Print published page addresses
+        shell: bash
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -Eeuo pipefail
+          echo "CHASBAN home: ${PAGE_URL}"
+          echo "CHASBAN V1:   ${PAGE_URL}v1.html"
+          echo "CHASBAN V2:   ${PAGE_URL}v2.html"
