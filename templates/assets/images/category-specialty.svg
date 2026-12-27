@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="420" viewBox="0 0 620 420" fill="none">
+ <defs><linearGradient id="tube" x1="215" y1="50" x2="365" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#D9D9D0"/></linearGradient></defs>
+ <circle cx="310" cy="207" r="168" fill="#F4EEDB"/><ellipse cx="310" cy="352" rx="166" ry="20" fill="#6F6137" opacity=".13"/>
+ <g transform="translate(210 63) rotate(-8 92 142)"><path d="M38 31c0-17 14-31 31-31h63c17 0 31 14 31 31v227l-24 48H62l-24-48V31Z" fill="url(#tube)" stroke="#B9B9B0" stroke-width="5"/><path d="M61 0h79v24H61z" fill="#282B25"/><path d="M52 94h97v127H52z" fill="#F4C51B"/><text x="101" y="142" text-anchor="middle" fill="#1D1F1A" font-family="Arial" font-weight="900" font-size="17">CHASBAN</text><text x="101" y="165" text-anchor="middle" fill="#1D1F1A" font-family="Arial" font-weight="700" font-size="12">FLEX</text><path d="M75 190h52" stroke="#9D8B46" stroke-width="4" stroke-linecap="round"/><path d="M77 202h48" stroke="#9D8B46" stroke-width="3" stroke-linecap="round"/></g>
+ <g transform="translate(375 227)"><path d="M0 22h93v97c0 12-10 22-22 22H22C10 141 0 131 0 119V22Z" fill="#292C26"/><path d="M8 8h77v25H8z" fill="#F4C51B"/><path d="M18 60h57v42H18z" fill="#F5EBC8"/><text x="46" y="86" text-anchor="middle" fill="#20221D" font-family="Arial" font-size="13" font-weight="900">CH</text></g>
+ <path d="m142 108 11-11 11 11-11 11-11-11Z" fill="#E6B900"/><circle cx="464" cy="104" r="6" fill="#292B25"/>
+</svg>
