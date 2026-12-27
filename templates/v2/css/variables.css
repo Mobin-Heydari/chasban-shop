@@ -60,29 +60,6 @@
   font-display: swap;
 }
 
-/* ── فونت پشتیبان Vazir (نسخه قدیمی‌تر، به‌عنوان fallback) ── */
-@font-face {
-  font-family: "Vazir";
-  src: url("../assets/fonts/vazir-font-v16.1.0/Vazir-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Vazir";
-  src: url("../assets/fonts/vazir-font-v16.1.0/Vazir-Medium.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Vazir";
-  src: url("../assets/fonts/vazir-font-v16.1.0/Vazir-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
   /* ── رنگ‌ها: هویت بصری چسبان ── */
   --yellow-500: #ffc928;   /* زرد اصلی */
@@ -110,7 +87,7 @@
   --text-on-dark-muted: #a9a9a2;
 
   /* ── تایپوگرافی ── */
-  --font-fa: "Vazirmatn", "Vazir", Tahoma, "Segoe UI", sans-serif;
+  --font-fa: "Vazirmatn", Tahoma, "Segoe UI", sans-serif;
   --font-en: Arial, Helvetica, sans-serif;
 
   --fs-display: clamp(2.25rem, 5.2vw, 4.25rem);
