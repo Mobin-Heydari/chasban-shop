@@ -127,8 +127,17 @@ def make_homepage() -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4c51b">
-  <meta name="description" content="وب‌سایت شرکت چسبان؛ انتخاب و مشاهده دو نسخه طراحی وب‌سایت فروش عمده انواع چسب.">
-  <title>چسبان | انتخاب نسخه وب‌سایت</title>
+  <meta name="description" content="وب‌سایت شرکت چسبان؛ مشاهده نسخه‌های طراحی و راهکارهای تأمین و فروش عمده انواع چسب صنعتی، ساختمانی و بسته‌بندی.">
+  <meta name="robots" content="index,follow">
+  <title>چسبان | فروش عمده انواع چسب</title>
+  <link rel="canonical" href="{BASE_URL}/">
+  <meta property="og:title" content="چسبان | فروش عمده انواع چسب">
+  <meta property="og:description" content="راهکار تأمین و فروش عمده انواع چسب برای کسب‌وکارها، فروشگاه‌ها و مجموعه‌های تولیدی.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:url" content="{BASE_URL}/">
+  <meta property="og:image" content="{BASE_URL}/templates/v2/assets/images/hero/hero-products.svg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="templates/v2/assets/images/brand/favicon.svg">
   <style>
     :root {{ color-scheme: light; --yellow:#f4c51b; --ink:#171817; --paper:#f8f7f1; --muted:#77796f; }}
