@@ -1,0 +1,219 @@
+/* ═══════════════════════════════════════════════════════════
+   responsive.css — نقطه‌های شکست واکنش‌گرا (موبایل‌محور)
+   پایه: موبایل (۳۶۰+) → ۶۴۰ → ۷۶۸ → ۱۰۲۴ → ۱۲۸۰ → ۱۴۴۰
+   ═══════════════════════════════════════════════════════════ */
+
+/* فاصله زیر CTA ثابت موبایل تا پوشش نشدن فوتر */
+@media (max-width: 767px) {
+  body {
+    padding-bottom: 78px;
+  }
+}
+
+/* ─────────────── ≥ ۶۴۰px ─────────────── */
+@media (min-width: 640px) {
+  .category-grid,
+  .product-grid,
+  .industry-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .field--full {
+    grid-column: 1 / -1;
+  }
+
+  .inquiry__contacts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .site-footer__main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 32px;
+  }
+}
+
+/* ─────────────── ≥ ۷۶۸px ─────────────── */
+@media (min-width: 768px) {
+  :root {
+    --header-h: 72px;
+  }
+
+  .announcement__inner {
+    flex-wrap: nowrap;
+  }
+
+  .trust__grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+
+  .trust__item {
+    padding-inline: 22px;
+    border-inline-start: 1px solid rgba(255, 255, 255, 0.13);
+  }
+
+  .trust__item:first-child {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+
+  .trust__item:last-child {
+    padding-inline-end: 0;
+  }
+
+  .mobile-cta {
+    display: none;
+  }
+
+  body {
+    padding-bottom: 0;
+  }
+}
+
+/* ─────────────── ≥ ۱۰۲۴px (دسکتاپ) ─────────────── */
+@media (min-width: 1024px) {
+  /* منوی دسکتاپ */
+  .menu-toggle {
+    display: none;
+  }
+
+  .main-nav {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(14px, 1.9vw, 28px);
+    margin-inline: auto;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    animation: none;
+  }
+
+  .main-nav a {
+    padding-block: 6px;
+    border: 0;
+    font-size: 0.8125rem;
+    white-space: nowrap;
+  }
+
+  .main-nav a.is-active::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: -2px;
+    height: 2px;
+    background: var(--yellow-600);
+    border-radius: 2px;
+  }
+
+  .site-header__actions {
+    margin-inline-start: 0;
+  }
+
+  /* چیدمان دو ستونه بخش‌ها */
+  .hero__layout {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: clamp(40px, 4.5vw, 72px);
+  }
+
+  .section-head--row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: clamp(32px, 5vw, 64px);
+  }
+
+  .section-head--row .section-head__aside {
+    max-width: 42ch;
+    margin-top: 0;
+    margin-bottom: 6px;
+    text-align: start;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .category-card--featured {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .category-card--featured img {
+    height: clamp(240px, 26vw, 360px);
+  }
+
+  .industry-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .wholesale__layout {
+    grid-template-columns: 1.08fr 0.92fr;
+  }
+
+  .why__layout {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: clamp(56px, 6vw, 88px);
+  }
+
+  .inquiry__layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: clamp(48px, 5vw, 80px);
+  }
+
+  .faq__layout {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+
+  /* تایم‌لاین افقی */
+  .process-timeline {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding-top: 62px;
+  }
+
+  .process-timeline::before {
+    top: 23px;
+    bottom: auto;
+    inset-inline: 10%;
+    width: auto;
+    height: 2px;
+    background: linear-gradient(90deg, rgba(243, 175, 0, 0.25), var(--yellow-500), rgba(243, 175, 0, 0.25));
+  }
+
+  .process-step {
+    padding-inline-start: 0;
+    padding-top: 0;
+  }
+
+  .process-step__node {
+    top: -62px;
+    inset-inline-start: 0;
+  }
+
+  .site-footer__main {
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 48px;
+  }
+}
+
+/* ─────────────── ≥ ۱۲۸۰px ─────────────── */
+@media (min-width: 1280px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .float-card--top {
+    inset-inline-end: -28px;
+  }
+
+  .float-card--bottom {
+    inset-inline-start: -28px;
+  }
+}

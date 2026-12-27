@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="420" viewBox="0 0 620 420" fill="none">
+ <defs>
+  <linearGradient id="oA" x1="130" y1="35" x2="420" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF0A9"/><stop offset="1" stop-color="#F3AF00"/></linearGradient>
+  <linearGradient id="oB" x1="120" y1="150" x2="300" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#E4C16B"/><stop offset="1" stop-color="#A77C1B"/></linearGradient>
+ </defs>
+ <ellipse cx="312" cy="359" rx="180" ry="25" fill="#8E751D" opacity=".16"/>
+ <circle cx="310" cy="204" r="169" fill="url(#oA)" opacity=".6"/>
+ <circle cx="310" cy="204" r="169" stroke="#25251F" stroke-opacity=".16" stroke-dasharray="5 9"/>
+ <g transform="translate(120 168)">
+  <path d="m0 56 118-62 132 60-124 70L0 56Z" fill="#F1DDAF"/>
+  <path d="m0 56 126 68v118L0 174V56Z" fill="url(#oB)"/>
+  <path d="m126 124 124-70v117l-124 71V124Z" fill="#986D1C"/>
+  <path d="M44 96h66v44H44z" fill="#242720" transform="skewY(29)"/>
+  <text x="76" y="126" fill="#FFC928" font-family="Arial" font-size="17" font-weight="900" transform="skewY(29)">CH</text>
+ </g>
+ <g transform="translate(366 116)">
+  <path d="M34 30h108l16 30v168c0 16-13 29-29 29H47c-16 0-29-13-29-29V60l16-30Z" fill="#2B2E28" stroke="#191B18" stroke-width="5"/>
+  <path d="M58 30V14h60v16" stroke="#20231F" stroke-width="9" stroke-linecap="round"/>
+  <path d="M35 110h106v88H35z" fill="#FFC928"/>
+  <text x="88" y="150" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="900" font-size="19">CHASBAN</text>
+  <text x="88" y="172" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="700" font-size="9" letter-spacing="2">ASSORTED</text>
+ </g>
+ <path d="M92 104h47M115 81v47M485 300h42M506 279v42" stroke="#262720" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+ <circle cx="455" cy="96" r="8" fill="#fff"/><circle cx="172" cy="300" r="5" fill="#252720"/>
+</svg>

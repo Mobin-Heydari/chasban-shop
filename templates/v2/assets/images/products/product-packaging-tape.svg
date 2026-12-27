@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none">
+ <defs>
+  <linearGradient id="p3bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#F6F5F0"/><stop offset="1" stop-color="#ECEBE4"/></linearGradient>
+  <linearGradient id="p3tape" x1="230" y1="140" x2="420" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE98F"/><stop offset="1" stop-color="#E8B800"/></linearGradient>
+  <radialGradient id="p3glow" cx="0" cy="0" r="1" gradientTransform="translate(320 150) rotate(90) scale(190 260)" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+ </defs>
+ <rect width="640" height="480" fill="url(#p3bg)"/>
+ <rect width="640" height="480" fill="url(#p3glow)"/>
+ <ellipse cx="320" cy="392" rx="140" ry="22" fill="#1D201C" opacity=".14"/>
+ <g transform="translate(196 118)">
+  <path d="M124 0c70 0 127 48 127 107v66c0 59-57 107-127 107S-3 232-3 173v-66C-3 48 54 0 124 0Z" fill="url(#p3tape)" stroke="#141613" stroke-width="5"/>
+  <path d="M124 66c35 0 63 24 63 54v34c0 30-28 54-63 54s-63-24-63-54v-34c0-30 28-54 63-54Z" fill="#F6F5F0" stroke="#141613" stroke-width="5"/>
+  <path d="M124 96c18 0 33 12 33 27v14c0 15-15 27-33 27s-33-12-33-27v-14c0-15 15-27 33-27Z" fill="#ECEBE4"/>
+  <path d="M245 96c26 10 42 30 42 56" stroke="#141613" stroke-width="5" fill="none"/>
+  <text x="124" y="52" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="900" font-size="22">CHASBAN</text>
+  <text x="124" y="74" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="700" font-size="9" letter-spacing="3">PACKAGING</text>
+ </g>
+ <path d="M474 306l44-16-6 26 30 6-52 22-8-24-26-4 18-10Z" fill="#FFC928" stroke="#141613" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M118 128h36M136 110v36" stroke="#FFC928" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="150" cy="330" r="7" fill="#FFC928"/>
+</svg>

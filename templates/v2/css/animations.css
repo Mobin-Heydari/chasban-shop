@@ -1,0 +1,68 @@
+/* ═══════════════════════════════════════════════════════════
+   animations.css — حرکت و انیمیشن‌ها
+   سلسله‌مراتب حرکتی: ۱۵۰ / ۲۵۰ / ۳۵۰ / ۶۰۰ / ۸۰۰ میلی‌ثانیه
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── ورود بخش‌ها هنگام اسکرول (فقط با JS فعال می‌شود) ── */
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity var(--dur-section) var(--ease),
+    transform var(--dur-section) var(--ease);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+html.js .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── کلیدفریم‌ها ── */
+@keyframes gentle-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 201, 40, 0.45); }
+  50% { box-shadow: 0 0 0 6px rgba(255, 201, 40, 0); }
+}
+
+/* ── جزئیات کوچک‌تر ── */
+.announcement__dot {
+  animation: pulse-dot 2.6s ease-in-out infinite;
+}
+
+/* ── حالت کاهش حرکت: نسخه‌ای واقعی و بدون حرکت ── */
+@media (prefers-reduced-motion: reduce) {
+  html.js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

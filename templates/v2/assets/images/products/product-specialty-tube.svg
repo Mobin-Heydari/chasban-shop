@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none">
+ <defs>
+  <linearGradient id="p4bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#F6F5F0"/><stop offset="1" stop-color="#ECEBE4"/></linearGradient>
+  <linearGradient id="p4tube" x1="268" y1="110" x2="392" y2="380" gradientUnits="userSpaceOnUse"><stop stop-color="#565A50"/><stop offset="1" stop-color="#1D201C"/></linearGradient>
+  <radialGradient id="p4glow" cx="0" cy="0" r="1" gradientTransform="translate(320 150) rotate(90) scale(190 260)" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+ </defs>
+ <rect width="640" height="480" fill="url(#p4bg)"/>
+ <rect width="640" height="480" fill="url(#p4glow)"/>
+ <ellipse cx="320" cy="404" rx="106" ry="18" fill="#1D201C" opacity=".14"/>
+ <g transform="translate(258 74)">
+  <path d="M40 0h52v30H40z" fill="#FFC928" stroke="#141613" stroke-width="5"/>
+  <path d="M48 30h36v18H48z" fill="#2B2E28" stroke="#141613" stroke-width="5"/>
+  <path d="M20 48h92l10 40v218c0 14-11 26-26 26H36c-15 0-26-12-26-26V88l10-40Z" fill="url(#p4tube)" stroke="#141613" stroke-width="5"/>
+  <path d="M18 156h96v116H18z" fill="#FFC928"/>
+  <text x="66" y="206" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="900" font-size="23">CHASBAN</text>
+  <text x="66" y="230" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="700" font-size="10" letter-spacing="3">SPECIALTY</text>
+  <path d="M46 250h40" stroke="#9A7600" stroke-width="4" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(418 250)">
+  <rect x="0" y="0" width="72" height="72" rx="10" fill="#FFF" stroke="#141613" stroke-width="4"/>
+  <path d="M18 36h36M36 18v36" stroke="#FFC928" stroke-width="7" stroke-linecap="round"/>
+ </g>
+ <path d="M124 140h36M142 122v36" stroke="#FFC928" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="510" cy="150" r="7" fill="#FFC928"/>
+</svg>

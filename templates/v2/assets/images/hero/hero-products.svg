@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="740" viewBox="0 0 900 740" fill="none">
+ <defs>
+  <linearGradient id="bg" x1="125" y1="70" x2="750" y2="690" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF1B1"/><stop offset="1" stop-color="#F3AF00"/></linearGradient>
+  <linearGradient id="yellow" x1="310" y1="160" x2="490" y2="640" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE36A"/><stop offset=".48" stop-color="#E9B80B"/><stop offset="1" stop-color="#C38F00"/></linearGradient>
+  <linearGradient id="white" x1="520" y1="170" x2="660" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#E4E2D9"/></linearGradient>
+  <linearGradient id="dark" x1="135" y1="230" x2="270" y2="610" gradientUnits="userSpaceOnUse"><stop stop-color="#5A5D55"/><stop offset="1" stop-color="#242722"/></linearGradient>
+  <filter id="shadow" x="65" y="78" width="770" height="655" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="17"/></filter>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1C1D18" opacity=".15"/></pattern>
+ </defs>
+ <ellipse cx="457" cy="636" rx="327" ry="50" fill="#725A0B" opacity=".22" filter="url(#shadow)"/>
+ <circle cx="450" cy="360" r="290" fill="url(#bg)" opacity=".62"/>
+ <circle cx="450" cy="360" r="290" stroke="#1C1D18" stroke-opacity=".16" stroke-dasharray="5 12" stroke-width="2"/>
+ <path d="M80 565h740v75H80z" fill="#D9A900" opacity=".38"/><path d="M80 565h740v75H80z" fill="url(#dots)"/>
+ <!-- dark industrial can -->
+ <g transform="translate(128 230)">
+  <path d="M31 38h128l17 48v265c0 25-18 44-42 44H56c-24 0-42-19-42-44V86l17-48Z" fill="url(#dark)" stroke="#171916" stroke-width="5"/>
+  <path d="M52 39V20h85v19" stroke="#171916" stroke-width="9" stroke-linecap="round"/>
+  <path d="M43 125h126v173H43z" fill="#FFC928"/>
+  <path d="M43 125h126v22H43z" fill="#FFE27B"/>
+  <text x="106" y="191" text-anchor="middle" fill="#171916" font-family="Arial,sans-serif" font-size="23" font-weight="900">CH</text>
+  <text x="106" y="215" text-anchor="middle" fill="#171916" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">BOND</text>
+  <path d="M65 252h82" stroke="#171916" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/><path d="M65 265h58" stroke="#171916" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M28 92h134" stroke="#A8AA9F" stroke-opacity=".25" stroke-width="3"/>
+ </g>
+ <!-- central adhesive bottle -->
+ <g transform="translate(330 112)">
+  <path d="M78 20h96v70l29 42v347c0 29-20 51-49 51H98c-29 0-49-22-49-51V132l29-42V20Z" fill="url(#yellow)" stroke="#A87F00" stroke-width="5"/>
+  <path d="M92 20h68v-9H92z" fill="#252720"/><path d="M100 0h52v20h-52z" fill="#282B25"/>
+  <path d="M51 145h152v267H51z" fill="#FFF7D6"/>
+  <path d="M51 145h152v52H51z" fill="#171916"/>
+  <text x="127" y="178" text-anchor="middle" fill="#FFC928" font-family="Arial,sans-serif" font-size="19" font-weight="900" letter-spacing="2">CHASBAN</text>
+  <text x="127" y="250" text-anchor="middle" fill="#20211D" font-family="Arial,sans-serif" font-size="32" font-weight="900">PRO</text>
+  <text x="127" y="277" text-anchor="middle" fill="#6C6D62" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">ADHESIVE</text>
+  <path d="M81 310h92M81 326h75M81 342h83" stroke="#B6B3A5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M75 378h105" stroke="#E3B315" stroke-width="9" stroke-linecap="round"/>
+  <path d="M63 456h181" stroke="#FFF1B1" stroke-opacity=".35" stroke-width="4"/>
+ </g>
+ <!-- white tube -->
+ <g transform="translate(555 215) rotate(8)">
+  <path d="M26 30c0-16 13-29 29-29h63c16 0 29 13 29 29v285l-19 35H45l-19-35V30Z" fill="url(#white)" stroke="#C8C7BE" stroke-width="4"/>
+  <path d="M45 3h83v22H45z" fill="#252720"/><path d="M50 350h73v35H50z" fill="#E04D36"/><path d="M59 385h55v25H59z" fill="#B93B2C"/>
+  <path d="M26 116h121v145H26z" fill="#FFC928"/>
+  <text x="86" y="164" text-anchor="middle" fill="#1E201B" font-family="Arial,sans-serif" font-size="20" font-weight="900">CHASBAN</text>
+  <text x="86" y="193" text-anchor="middle" fill="#1E201B" font-family="Arial,sans-serif" font-size="13" font-weight="700">SEAL</text>
+  <path d="M55 221h61" stroke="#927B33" stroke-width="3" stroke-linecap="round"/><path d="M65 235h42" stroke="#927B33" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <!-- small tape roll -->
+ <g transform="translate(680 455)"><ellipse cx="65" cy="65" rx="69" ry="61" fill="#E4B51A" stroke="#B68A00" stroke-width="5"/><ellipse cx="65" cy="65" rx="29" ry="26" fill="#F8F3DE" stroke="#B68A00" stroke-width="5"/><path d="M0 65c0 34 29 61 65 61s65-27 65-61" stroke="#FFE47B" stroke-width="7" opacity=".7"/></g>
+ <g fill="#24251F"><circle cx="780" cy="170" r="5"/><circle cx="792" cy="188" r="3"/><circle cx="102" cy="158" r="4"/></g>
+ <path d="m744 253 14-14 14 14-14 14-14-14Z" fill="#FFF5C9" stroke="#22231E" stroke-width="2"/><path d="m267 140 10-10 10 10-10 10-10-10Z" fill="#FFF5C9" stroke="#22231E" stroke-width="2"/>
+</svg>

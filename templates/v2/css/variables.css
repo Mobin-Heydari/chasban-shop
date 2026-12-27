@@ -1,0 +1,164 @@
+/* ═══════════════════════════════════════════════════════════
+   variables.css — ثبت فونت‌ها + توکن‌های طراحی (Design Tokens)
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── فونت محلی Vazirmatn (مجوز SIL OFL — assets/fonts/vazirmatn/OFL.txt) ── */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/vazirmatn/Vazirmatn-Thin.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/vazirmatn/Vazirmatn-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/vazirmatn/Vazirmatn-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/vazirmatn/Vazirmatn-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/vazirmatn/Vazirmatn-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/vazirmatn/Vazirmatn-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/vazirmatn/Vazirmatn-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../assets/fonts/vazirmatn/Vazirmatn-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── فونت پشتیبان Vazir (نسخه قدیمی‌تر، به‌عنوان fallback) ── */
+@font-face {
+  font-family: "Vazir";
+  src: url("../assets/fonts/vazir-font-v16.1.0/Vazir-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazir";
+  src: url("../assets/fonts/vazir-font-v16.1.0/Vazir-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Vazir";
+  src: url("../assets/fonts/vazir-font-v16.1.0/Vazir-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ── رنگ‌ها: هویت بصری چسبان ── */
+  --yellow-500: #ffc928;   /* زرد اصلی */
+  --yellow-600: #f3af00;   /* زرد عمیق */
+  --yellow-100: #fff4cc;   /* زرد کم‌رنگ */
+  --yellow-050: #fffbee;
+
+  --ink: #171717;          /* مشکی صنعتی */
+  --charcoal: #242424;     /* ذغالی */
+  --charcoal-2: #101010;
+
+  --paper: #fafaf6;        /* سفید گرم */
+  --gray-100: #f0f0eb;     /* خاکستری روشن */
+  --line: #e4e4de;         /* خط مویی */
+  --line-strong: #d3d3cb;
+  --white: #ffffff;
+
+  --text-strong: #171717;
+  --text-body: #3f3f3b;
+  --text-muted: #62625c;
+  --text-faint: #8a8a82;
+
+  --line-dark: rgba(255, 255, 255, 0.13);
+  --text-on-dark: #f4f4f0;
+  --text-on-dark-muted: #a9a9a2;
+
+  /* ── تایپوگرافی ── */
+  --font-fa: "Vazirmatn", "Vazir", Tahoma, "Segoe UI", sans-serif;
+  --font-en: Arial, Helvetica, sans-serif;
+
+  --fs-display: clamp(2.25rem, 5.2vw, 4.25rem);
+  --fs-h2: clamp(1.625rem, 3.4vw, 2.625rem);
+  --fs-h3: clamp(1rem, 1.4vw, 1.125rem);
+  --fs-body: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.75rem;
+
+  --lh-tight: 1.5;
+  --lh-body: 1.95;
+  --lh-sm: 1.85;
+
+  /* ── فاصله‌گذاری ── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --section-y: clamp(64px, 9vw, 116px);
+  --container: 1240px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --header-h: 64px;
+
+  /* ── گوشه‌ها (کنترل‌شده؛ صنعتی، نه کودکانه) ── */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+
+  /* ── سایه‌ها ── */
+  --shadow-sm: 0 2px 8px rgba(23, 23, 23, 0.06);
+  --shadow: 0 16px 40px rgba(23, 23, 23, 0.1);
+  --shadow-lg: 0 28px 70px rgba(23, 23, 23, 0.22);
+
+  /* ── زمان‌بندی حرکت (۱۵۰ / ۲۵۰ / ۳۵۰ / ۶۰۰ / ۸۰۰ میلی‌ثانیه) ── */
+  --dur-fast: 150ms;
+  --dur: 250ms;
+  --dur-ui: 350ms;
+  --dur-section: 600ms;
+  --dur-slow: 800ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ── لایه‌ها ── */
+  --z-header: 100;
+  --z-mobile-cta: 90;
+}

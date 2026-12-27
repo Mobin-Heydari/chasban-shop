@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none">
+ <defs>
+  <linearGradient id="p2bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#F6F5F0"/><stop offset="1" stop-color="#ECEBE4"/></linearGradient>
+  <linearGradient id="p2tube" x1="250" y1="80" x2="400" y2="410" gradientUnits="userSpaceOnUse"><stop stop-color="#FAFAF6"/><stop offset="1" stop-color="#D9D8D0"/></linearGradient>
+  <radialGradient id="p2glow" cx="0" cy="0" r="1" gradientTransform="translate(320 150) rotate(90) scale(190 260)" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+ </defs>
+ <rect width="640" height="480" fill="url(#p2bg)"/>
+ <rect width="640" height="480" fill="url(#p2glow)"/>
+ <ellipse cx="320" cy="416" rx="120" ry="20" fill="#1D201C" opacity=".14"/>
+ <g transform="translate(248 62)">
+  <path d="M46 0h68v34H46z" fill="#2B2E28" stroke="#141613" stroke-width="5"/>
+  <path d="M60 34h40v22H60z" fill="#FFC928" stroke="#141613" stroke-width="5"/>
+  <path d="M26 56h80l14 40v254c0 14-11 26-26 26H38c-15 0-26-12-26-26V96l14-40Z" fill="url(#p2tube)" stroke="#141613" stroke-width="5"/>
+  <path d="M20 172h92v128H20z" fill="#FFC928"/>
+  <text x="66" y="226" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="900" font-size="24">CHASBAN</text>
+  <text x="66" y="250" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="700" font-size="10" letter-spacing="3">CONSTRUCTION</text>
+  <path d="M44 270h44" stroke="#9A7600" stroke-width="4" stroke-linecap="round"/>
+  <path d="M26 96h80" stroke="#141613" stroke-width="4"/>
+ </g>
+ <g transform="translate(404 262) rotate(14)">
+  <rect x="0" y="0" width="34" height="132" rx="6" fill="#FFC928" stroke="#141613" stroke-width="5"/>
+  <rect x="0" y="34" width="34" height="56" fill="#171916"/>
+  <text x="17" y="70" text-anchor="middle" fill="#FFC928" font-family="Arial" font-weight="900" font-size="13" transform="rotate(-90 17 66)">CH</text>
+ </g>
+ <path d="M120 130h36M138 112v36" stroke="#FFC928" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="520" cy="150" r="7" fill="#FFC928"/>
+</svg>

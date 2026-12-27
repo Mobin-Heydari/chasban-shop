@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="420" viewBox="0 0 620 420" fill="none">
+ <defs>
+  <linearGradient id="gA" x1="130" y1="35" x2="420" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF0A9"/><stop offset="1" stop-color="#F3AF00"/></linearGradient>
+  <linearGradient id="gB" x1="240" y1="70" x2="370" y2="350" gradientUnits="userSpaceOnUse"><stop stop-color="#565A50"/><stop offset="1" stop-color="#20231F"/></linearGradient>
+ </defs>
+ <ellipse cx="312" cy="359" rx="180" ry="25" fill="#8E751D" opacity=".16"/>
+ <circle cx="310" cy="204" r="169" fill="url(#gA)" opacity=".6"/>
+ <circle cx="310" cy="204" r="169" stroke="#25251F" stroke-opacity=".16" stroke-dasharray="5 9"/>
+ <g transform="translate(198 66)">
+  <path d="M58 34h120v34H58z" fill="#FFC928" stroke="#191B18" stroke-width="5"/>
+  <path d="M78 0h80v36H78z" fill="#20231F" stroke="#191B18" stroke-width="5"/>
+  <path d="M46 68h144l-16 232c-1 15-13 26-28 26H90c-15 0-27-11-28-26L46 68Z" fill="url(#gB)" stroke="#191B18" stroke-width="5"/>
+  <path d="M64 146h108v106H64z" fill="#FFC928"/>
+  <text x="118" y="192" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="900" font-size="25">CHASBAN</text>
+  <text x="118" y="216" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="700" font-size="11" letter-spacing="3">GENERAL</text>
+  <path d="M92 234h52" stroke="#A37C00" stroke-width="4" stroke-linecap="round"/>
+ </g>
+ <path d="M92 104h47M115 81v47M485 285h42M506 264v42" stroke="#262720" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+ <circle cx="455" cy="103" r="8" fill="#fff"/><circle cx="172" cy="300" r="5" fill="#252720"/>
+</svg>

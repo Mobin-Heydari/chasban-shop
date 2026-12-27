@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none">
+ <defs>
+  <linearGradient id="p1bg" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#F6F5F0"/><stop offset="1" stop-color="#ECEBE4"/></linearGradient>
+  <linearGradient id="p1body" x1="230" y1="90" x2="420" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#565A50"/><stop offset="1" stop-color="#1D201C"/></linearGradient>
+  <radialGradient id="p1glow" cx="0" cy="0" r="1" gradientTransform="translate(320 150) rotate(90) scale(190 260)" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+ </defs>
+ <rect width="640" height="480" fill="url(#p1bg)"/>
+ <rect width="640" height="480" fill="url(#p1glow)"/>
+ <ellipse cx="320" cy="408" rx="150" ry="22" fill="#1D201C" opacity=".14"/>
+ <g transform="translate(214 74)">
+  <path d="M60 34h92v30H60z" fill="#FFC928" stroke="#141613" stroke-width="5"/>
+  <path d="M78 0h56v36H78z" fill="#2B2E28" stroke="#141613" stroke-width="5"/>
+  <path d="M36 64h140l22 34v218c0 20-16 36-36 36H50c-20 0-36-16-36-36V98l22-34Z" fill="url(#p1body)" stroke="#141613" stroke-width="5"/>
+  <path d="M30 154h152v132H30z" fill="#FFC928"/>
+  <text x="106" y="208" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="900" font-size="27">CHASBAN</text>
+  <text x="106" y="234" text-anchor="middle" fill="#171916" font-family="Arial" font-weight="700" font-size="11" letter-spacing="4">INDUSTRIAL</text>
+  <path d="M74 254h64" stroke="#9A7600" stroke-width="5" stroke-linecap="round"/>
+  <path d="M52 64 36 98M160 64l16 34" stroke="#141613" stroke-width="5"/>
+ </g>
+ <path d="M520 120h36M538 102v36" stroke="#FFC928" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="128" cy="140" r="7" fill="#FFC928"/>
+</svg>
