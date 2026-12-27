@@ -35,6 +35,10 @@ class PageInspector(HTMLParser):
             if value:
                 self.references.append(value)
 
+        href = values.get("href")
+        if href and href.startswith("#") and len(href) > 1:
+            self.fragments.append(unquote(urlsplit(href).fragment))
+
         if tag.lower() == "meta" and values.get("property", "").lower() == "og:image":
             image_url = values.get("content")
             if image_url:
