@@ -39,7 +39,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
 
@@ -79,6 +79,7 @@ jobs:
         with:
           path: _site
           retention-days: 3
+          include-hidden-files: true
 
   deploy:
     name: Publish CHASBAN website
